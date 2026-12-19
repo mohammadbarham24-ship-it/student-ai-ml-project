@@ -71,5 +71,4 @@ student-ai-ml-project/
 
 ---
 
-## 🎥 رابط الفيديو (Microsoft Teams Recording)
-* **[ضع رابط فيديو Teams هنا بعد الرفع]**
+(https://drive.google.com/file/d/12pJib24-QALmsX8AWEJNF9BkFjqG2mlf/view?usp=drive_link)
